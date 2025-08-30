@@ -1,0 +1,30 @@
+package com.codegnan.javafundamentals;
+
+import java.util.Scanner;
+
+public class DiscountCalculator {
+
+	public static void main(String[] args) {
+		Scanner scanner=new Scanner(System.in);
+		System.out.println("Enter Purchase Amount :");
+		double purchaseAmount = scanner.nextDouble();
+		double discount=(purchaseAmount>=100)?0.2:(purchaseAmount>=50)?0.1:0.0;
+		double discountAmount=purchaseAmount*discount;
+		double remainingAmount=purchaseAmount-discountAmount;
+		double percentDiscount=discount*100;
+		System.out.println("Amount after applying"+percentDiscount+"%discount"+remainingAmount);
+		System.out.println("Discount applied:"+discountAmount);
+		scanner.close();
+
+	}
+
+}
+
+//based on marks display the grade
+//if marks>=90-->O 
+//marks>=80-->S 
+//marks>=70-->A  
+//marks>=60-->B  
+//marks>=50-->C  
+//marks>=35-->D
+//marks<=35-->F
